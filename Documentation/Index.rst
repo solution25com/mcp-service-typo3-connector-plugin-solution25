@@ -1,8 +1,8 @@
 ..  _start:
 
-============
-AI connector
-============
+=================================
+solution25 AI Connector for TYPO3
+=================================
 
 :Extension key:
     solution25_ai_connector

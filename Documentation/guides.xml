@@ -5,12 +5,13 @@
         links-are-relative="true">
     <extension class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
                project-home="https://extensions.typo3.org/extension/solution25_ai_connector"
-               project-repository="https://bitbucket.org/solution-25/mcp-service-typo3-connector-plugin"
+               project-repository="https://github.com/solution25com/mcp-service-typo3-connector-plugin-solution25"
+               project-issues="https://github.com/solution25com/mcp-service-typo3-connector-plugin-solution25/issues"
                typo3-core-preferred="stable"
                interlink-shortcode="solution25/typo3-ai-connector"
     />
-    <project title="AI connector"
-             release="0.1.0"
+    <project title="solution25 AI Connector for TYPO3"
+             release="0.1.1"
              version="0.1"
              copyright="since 2026 by Solution25"
     />

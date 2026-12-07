@@ -8,7 +8,7 @@ use TYPO3\CMS\Core\Core\Environment;
 
 final class GatewayConfiguration
 {
-    public const DEFAULT_MCP_URL = 'https://shopware-mcp.development-s25.com/mcp';
+    public const DEFAULT_MCP_URL = 'https://mcp.solution25.com/mcp';
 
     public const ENVIRONMENT_VARIABLE = 'AI_CONNECTOR_GATEWAY_URL';
 

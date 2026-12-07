@@ -36,7 +36,7 @@ disconnect counting as "already disconnected".
 - At `/mcp` only the tools of the connected site's platform are offered for it; TYPO3 tools are named
   `solution25-typo3-*`.
 - The extension's address is `GatewayConfiguration::DEFAULT_MCP_URL`
-  (`https://shopware-mcp.development-s25.com/mcp`). It calls the API on the same host
+  (`https://mcp.solution25.com/mcp`). It calls the API on the same host
   (`<origin>/api/v1/…`). `AI_CONNECTOR_GATEWAY_URL` overrides it for development.
 
 ### A2. Permission keys

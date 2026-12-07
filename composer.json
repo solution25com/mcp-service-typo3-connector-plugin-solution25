@@ -1,8 +1,9 @@
 {
     "name": "solution25/typo3-ai-connector",
     "type": "typo3-cms-extension",
-    "description": "AI connector - Connects a TYPO3 site to AI clients such as Claude through the Solution25 MCP gateway.",
+    "description": "solution25 AI Connector for TYPO3 - Connects a TYPO3 site to AI clients such as Claude through the Solution25 MCP gateway.",
     "license": "GPL-2.0-or-later",
+    "homepage": "https://extensions.typo3.org/extension/solution25_ai_connector",
     "keywords": [
         "ai",
         "mcp",
@@ -17,7 +18,8 @@
         }
     ],
     "support": {
-        "source": "https://bitbucket.org/solution-25/mcp-service-typo3-connector-plugin"
+        "issues": "https://github.com/solution25com/mcp-service-typo3-connector-plugin-solution25/issues",
+        "source": "https://github.com/solution25com/mcp-service-typo3-connector-plugin-solution25"
     },
     "require": {
         "php": "^8.2",

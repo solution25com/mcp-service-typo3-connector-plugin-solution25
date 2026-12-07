@@ -1,4 +1,4 @@
-# AI connector for TYPO3
+# solution25 AI Connector for TYPO3
 
 Connects a TYPO3 site to Claude and other AI clients through the Solution25 MCP gateway (`node-mcp`).
 An admin pairs a site with the one-time code shown on the gateway's sign-in page, picks what the AI
@@ -73,7 +73,7 @@ extension's site check takes its place. Default language and live workspace only
 ## Configuration
 
 - **Connector address:** the gateway's one MCP address for every platform, fixed to
-  `GatewayConfiguration::DEFAULT_MCP_URL` (`https://shopware-mcp.development-s25.com/mcp`). The module
+  `GatewayConfiguration::DEFAULT_MCP_URL` (`https://mcp.solution25.com/mcp`). The module
   shows it; it is what you add in the AI client. The plugin API is called on the same host
   (`<origin>/api/v1/…`). For development the server environment can override it with
   `AI_CONNECTOR_GATEWAY_URL`, e.g. `https://<ngrok>/mcp` (https, or http only to localhost or in the
